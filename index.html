@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Base — JOCUM</title>
+  <meta name="description" content="Site da base: conheça a JOCUM, as escolas e como apoiar.">
+  <!-- Fontes do Google: Anton (títulos grandes) e Archivo (textos).
+       Se quiser trocar as fontes, mude esta linha e o style.css. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Ligação com o CSS: esta linha conecta o index.html ao style.css -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============================================================
+     BARRA DE MENU (fica fixa no topo, transparente sobre o hero)
+     Os links trocam de "página" sem recarregar o site: o
+     script.js mostra a seção escolhida e esconde as outras.
+     ============================================================ -->
+<header class="menu" id="menu">
+  <!-- Nome/logo da base: troque "BASE" pelo nome real da sua base -->
+  <a class="logo" href="#inicio" data-pagina-link="inicio">BASE<span>.</span></a>
+
+  <!-- Botão de abrir/fechar o menu no celular -->
+  <button class="menu-botao" id="menu-botao" type="button"
+          aria-label="Abrir menu" aria-expanded="false">☰</button>
+
+  <nav class="menu-links" id="menu-links" aria-label="Menu principal">
+    <a href="#inicio" data-pagina-link="inicio" class="ativo">Página inicial</a>
+    <a href="#jocum" data-pagina-link="jocum">O que é a JOCUM</a>
+    <a href="#escolas" data-pagina-link="escolas">Escolas</a>
+    <!-- "Quero apoiar" é o botão de ação em destaque do menu -->
+    <a href="#apoiar" data-pagina-link="apoiar" class="menu-acao">Quero apoiar</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- ============================================================
+     PÁGINA 1 · PÁGINA INICIAL
+     ============================================================ -->
+<section class="pagina ativa" id="pagina-inicio" data-pagina="inicio">
+
+  <!-- HERO: tela cheia com foto/vídeo de fundo e título gigante.
+       O fundo atual é um degradê de EXEMPLO. Para colocar a foto
+       real, apague a div .hero-fundo e cole no lugar:
+       <img class="hero-foto" src="imagens/hero.jpg" alt="">
+       Para vídeo de fundo, use:
+       <video class="hero-foto" autoplay muted loop playsinline>
+         <source src="videos/hero.mp4" type="video/mp4">
+       </video> -->
+  <div class="hero">
+    <div class="hero-fundo" aria-hidden="true"></div>
+    <p class="selo-exemplo">Foto/vídeo de fundo · exemplo</p>
+    <div class="hero-texto">
+      <p class="etiqueta">Jovens Com Uma Missão</p>
+      <h1>Conhecer a Deus<br>e fazê-lo <em>conhecido</em></h1>
+      <p class="hero-apoio">
+        Texto de exemplo: apresente a base em uma ou duas frases —
+        onde vocês estão, o que fazem e o convite para quem chegou.
+      </p>
+      <div class="hero-botoes">
+        <a class="botao botao-cheio" href="#escolas" data-pagina-link="escolas">Conhecer as escolas</a>
+        <a class="botao botao-contorno" href="#jocum" data-pagina-link="jocum">O que é a JOCUM</a>
+      </div>
+    </div>
+    <p class="hero-rolar" aria-hidden="true">Role para baixo ↓</p>
+  </div>
+
+  <!-- FAIXA ROLANTE (marquee) com palavras-chave.
+       Para trocar as palavras, edite os <span> abaixo — a lista
+       aparece duas vezes para a rolagem não ter emenda. -->
+  <div class="faixa" aria-hidden="true">
+    <div class="faixa-trilho">
+      <span>Missões</span><span>✦</span><span>Discipulado</span><span>✦</span>
+      <span>Escolas</span><span>✦</span><span>Adoração</span><span>✦</span>
+      <span>Intercessão</span><span>✦</span><span>Comunidade</span><span>✦</span>
+      <span>Missões</span><span>✦</span><span>Discipulado</span><span>✦</span>
+      <span>Escolas</span><span>✦</span><span>Adoração</span><span>✦</span>
+      <span>Intercessão</span><span>✦</span><span>Comunidade</span><span>✦</span>
+    </div>
+  </div>
+
+  <!-- QUEM SOMOS (resumo) -->
+  <div class="secao">
+    <p class="etiqueta revelar">Quem somos</p>
+    <h2 class="titulo-secao revelar">Uma base, uma família,<br>uma missão.</h2>
+    <p class="texto-grande revelar">
+      Texto de exemplo: conte aqui, em poucas linhas, a história e o
+      coração da base — quando começou, o que Deus tem feito e o que
+      vocês sonham para os próximos anos.
+    </p>
+    <a class="botao botao-escuro revelar" href="#jocum" data-pagina-link="jocum">Conhecer a JOCUM</a>
+  </div>
+
+  <!-- DESTAQUES: fileira de cards verticais (estilo Shorts),
+       que rola na horizontal com barra de rolagem embaixo.
+       Para adicionar um card, copie um bloco
+       <article class="cartao-destaque">...</article> inteiro e
+       cole depois do último, trocando título e link.
+       A foto de cada card é um degradê de EXEMPLO: para colocar
+       a foto real, apague a div .destaque-foto do card e cole
+       no lugar:
+       <img class="destaque-foto" src="imagens/destaque-1.jpg" alt=""> -->
+  <div class="secao secao-clara">
+    <p class="etiqueta revelar">A vida na base</p>
+    <h2 class="titulo-secao revelar">Veja de perto</h2>
+    <p class="texto revelar">
+      Texto de exemplo: mostre aqui fotos reais da base — escolas,
+      cultos, projetos e o dia a dia da equipe. Deslize os cards
+      para o lado para ver mais.
+    </p>
+
+    <div class="fileira-destaques" id="fileira-destaques">
+
+      <article class="cartao-destaque revelar">
+        <div class="destaque-foto destaque-foto-1" aria-hidden="true"></div>
+        <span class="selo-exemplo selo-canto">Exemplo</span>
+        <div class="destaque-texto">
+          <h3>Escola de discipulado</h3>
+          <a class="botao-destaque" href="#escolas" data-pagina-link="escolas">Saiba mais</a>
+        </div>
+      </article>
+
+      <article class="cartao-destaque revelar">
+        <div class="destaque-foto destaque-foto-2" aria-hidden="true"></div>
+        <span class="selo-exemplo selo-canto">Exemplo</span>
+        <div class="destaque-texto">
+          <h3>Adoração e intercessão</h3>
+          <a class="botao-destaque" href="#jocum" data-pagina-link="jocum">Saiba mais</a>
+        </div>
+      </article>
+
+      <article class="cartao-destaque revelar">
+        <div class="destaque-foto destaque-foto-3" aria-hidden="true"></div>
+        <span class="selo-exemplo selo-canto">Exemplo</span>
+        <div class="destaque-texto">
+          <h3>Missões na cidade</h3>
+          <a class="botao-destaque" href="#jocum" data-pagina-link="jocum">Saiba mais</a>
+        </div>
+      </article>
+
+      <article class="cartao-destaque revelar">
+        <div class="destaque-foto destaque-foto-2" aria-hidden="true"></div>
+        <span class="selo-exemplo selo-canto">Exemplo</span>
+        <div class="destaque-texto">
+          <h3>Vida em comunidade</h3>
+          <a class="botao-destaque" href="#jocum" data-pagina-link="jocum">Saiba mais</a>
+        </div>
+      </article>
+
+      <article class="cartao-destaque revelar">
+        <div class="destaque-foto destaque-foto-1" aria-hidden="true"></div>
+        <span class="selo-exemplo selo-canto">Exemplo</span>
+        <div class="destaque-texto">
+          <h3>Treinamentos e seminários</h3>
+          <a class="botao-destaque" href="#escolas" data-pagina-link="escolas">Saiba mais</a>
+        </div>
+      </article>
+
+      <article class="cartao-destaque revelar">
+        <div class="destaque-foto destaque-foto-3" aria-hidden="true"></div>
+        <span class="selo-exemplo selo-canto">Exemplo</span>
+        <div class="destaque-texto">
+          <h3>Seja um mantenedor</h3>
+          <a class="botao-destaque" href="#apoiar" data-pagina-link="apoiar">Saiba mais</a>
+        </div>
+      </article>
+    </div>
+
+    <!-- Barra de rolagem horizontal, embaixo dos cards.
+         Arrastar esta barra move a fileira para o lado, e
+         deslizar a fileira move a barra junto (quem liga os
+         dois é o script.js, na parte 6). -->
+    <input class="barra-destaques" id="barra-destaques" type="range"
+           min="0" max="1000" step="1" value="0"
+           aria-label="Rolar os cards para o lado">
+  </div>
+
+  <!-- FORMAS DE SE ENVOLVER (cards) -->
+  <div class="secao secao-escura">
+    <p class="etiqueta revelar">Envolva-se</p>
+    <h2 class="titulo-secao revelar">Três jeitos de<br>fazer parte</h2>
+    <div class="grade-cards">
+      <article class="card revelar">
+        <p class="card-numero">01</p>
+        <h3>Estudar</h3>
+        <p>Texto de exemplo: escolas de discipulado e treinamento para
+           crescer em Deus e descobrir o seu chamado.</p>
+        <a class="card-link" href="#escolas" data-pagina-link="escolas">Ver escolas →</a>
+      </article>
+      <article class="card revelar">
+        <p class="card-numero">02</p>
+        <h3>Servir</h3>
+        <p>Texto de exemplo: venha como voluntário ou obreiro e sirva
+           junto com a equipe da base no dia a dia.</p>
+        <a class="card-link" href="#apoiar" data-pagina-link="apoiar">Quero servir →</a>
+      </article>
+      <article class="card revelar">
+        <p class="card-numero">03</p>
+        <h3>Apoiar</h3>
+        <p>Texto de exemplo: sustente a obra com oração e com ofertas
+           mensais ou únicas, de onde você estiver.</p>
+        <a class="card-link" href="#apoiar" data-pagina-link="apoiar">Quero apoiar →</a>
+      </article>
+    </div>
+  </div>
+
+  <!-- CHAMADO FINAL (CTA) -->
+  <div class="chamado">
+    <h2 class="revelar">O seu lugar<br>é <em>aqui</em>.</h2>
+    <p class="revelar">Texto de exemplo: feche a página inicial com um
+       convite direto para a próxima escola ou para apoiar a base.</p>
+    <a class="botao botao-cheio revelar" href="#apoiar" data-pagina-link="apoiar">Quero apoiar</a>
+  </div>
+</section>
+
+<!-- ============================================================
+     PÁGINA 2 · O QUE É A JOCUM
+     ============================================================ -->
+<section class="pagina" id="pagina-jocum" data-pagina="jocum">
+  <div class="hero hero-menor">
+    <div class="hero-fundo hero-fundo-jocum" aria-hidden="true"></div>
+    <p class="selo-exemplo">Foto de fundo · exemplo</p>
+    <div class="hero-texto">
+      <p class="etiqueta">O que é a JOCUM</p>
+      <h1>Jovens Com<br>Uma <em>Missão</em></h1>
+    </div>
+  </div>
+
+  <div class="secao">
+    <p class="texto-grande revelar">
+      A JOCUM (Jovens Com Uma Missão) é um movimento missionário
+      internacional de cristãos de muitas denominações, dedicado a
+      apresentar Jesus pessoalmente a esta geração e a treinar e
+      enviar obreiros para os povos e lugares que ainda não o conhecem.
+    </p>
+    <p class="texto revelar">
+      Texto de exemplo: complete com a história — a JOCUM nasceu em
+      1960, a partir da visão de Loren Cunningham, e hoje está presente
+      em dezenas de países, com bases e escolas espalhadas pelo mundo.
+      Adapte este texto com as palavras da sua base.
+    </p>
+  </div>
+
+  <!-- VALORES (cards) -->
+  <div class="secao secao-clara">
+    <p class="etiqueta revelar">Nossos valores</p>
+    <h2 class="titulo-secao revelar">O que nos move</h2>
+    <div class="grade-cards">
+      <article class="card card-claro revelar">
+        <h3>Conhecer a Deus</h3>
+        <p>Texto de exemplo: tudo começa no relacionamento com Deus —
+           adoração, oração e a Palavra no centro da vida da base.</p>
+      </article>
+      <article class="card card-claro revelar">
+        <h3>Fazer Deus conhecido</h3>
+        <p>Texto de exemplo: levamos o evangelho às cidades, aos povos
+           e às esferas da sociedade, perto e longe.</p>
+      </article>
+      <article class="card card-claro revelar">
+        <h3>Ouvir a voz de Deus</h3>
+        <p>Texto de exemplo: buscamos direção de Deus em tudo, grandes
+           e pequenas decisões, e obedecemos ao que Ele fala.</p>
+      </article>
+      <article class="card card-claro revelar">
+        <h3>Trabalhar em equipe</h3>
+        <p>Texto de exemplo: ninguém faz missão sozinho — vivemos e
+           servimos em comunidade, como uma família.</p>
+      </article>
+    </div>
+  </div>
+
+  <div class="chamado">
+    <h2 class="revelar">Quer viver<br>isso de <em>perto</em>?</h2>
+    <p class="revelar">Texto de exemplo: convide o visitante a conhecer
+       as escolas ou a visitar a base.</p>
+    <a class="botao botao-cheio revelar" href="#escolas" data-pagina-link="escolas">Ver as escolas</a>
+  </div>
+</section>
+
+<!-- ============================================================
+     PÁGINA 3 · ESCOLAS
+     Para adicionar uma escola, copie um bloco
+     <article class="card-escola">...</article> inteiro e cole
+     depois do último, trocando nome, duração e texto.
+     ============================================================ -->
+<section class="pagina" id="pagina-escolas" data-pagina="escolas">
+  <div class="hero hero-menor">
+    <div class="hero-fundo hero-fundo-escolas" aria-hidden="true"></div>
+    <p class="selo-exemplo">Foto de fundo · exemplo</p>
+    <div class="hero-texto">
+      <p class="etiqueta">Escolas</p>
+      <h1>Treine.<br>Cresça. <em>Vá.</em></h1>
+    </div>
+  </div>
+
+  <div class="secao">
+    <p class="texto-grande revelar">
+      Texto de exemplo: apresente as escolas da base em uma frase —
+      para quem são e o que a pessoa vive nelas.
+    </p>
+
+    <div class="lista-escolas">
+      <article class="card-escola revelar">
+        <div class="escola-foto escola-foto-1" aria-hidden="true">
+          <span class="selo-exemplo selo-canto">Foto · exemplo</span>
+        </div>
+        <div class="escola-texto">
+          <p class="etiqueta">Escola de exemplo</p>
+          <h3>ETED — Escola de Treinamento e Discipulado</h3>
+          <p>Texto de exemplo: a escola porta de entrada da JOCUM.
+             Um tempo de conhecer a Deus mais fundo, ser transformado
+             e sair em prático missionário.</p>
+          <ul class="escola-detalhes">
+            <li><strong>Duração:</strong> exemplo — 5 meses</li>
+            <li><strong>Próxima turma:</strong> exemplo — março</li>
+          </ul>
+          <a class="botao botao-escuro" href="#apoiar" data-pagina-link="apoiar">Quero me inscrever</a>
+        </div>
+      </article>
+
+      <article class="card-escola revelar">
+        <div class="escola-foto escola-foto-2" aria-hidden="true">
+          <span class="selo-exemplo selo-canto">Foto · exemplo</span>
+        </div>
+        <div class="escola-texto">
+          <p class="etiqueta">Escola de exemplo</p>
+          <h3>Escola de Missões</h3>
+          <p>Texto de exemplo: treinamento para quem já fez a ETED e
+             quer se preparar para o campo missionário de longo prazo.</p>
+          <ul class="escola-detalhes">
+            <li><strong>Duração:</strong> exemplo — 3 meses</li>
+            <li><strong>Pré-requisito:</strong> exemplo — ETED concluída</li>
+          </ul>
+          <a class="botao botao-escuro" href="#apoiar" data-pagina-link="apoiar">Quero me inscrever</a>
+        </div>
+      </article>
+
+      <article class="card-escola revelar">
+        <div class="escola-foto escola-foto-3" aria-hidden="true">
+          <span class="selo-exemplo selo-canto">Foto · exemplo</span>
+        </div>
+        <div class="escola-texto">
+          <p class="etiqueta">Escola de exemplo</p>
+          <h3>Escola de Artes</h3>
+          <p>Texto de exemplo: use a arte — desenho, animação, música,
+             teatro — como linguagem para alcançar pessoas e culturas.</p>
+          <ul class="escola-detalhes">
+            <li><strong>Duração:</strong> exemplo — 3 meses</li>
+            <li><strong>Próxima turma:</strong> exemplo — agosto</li>
+          </ul>
+          <a class="botao botao-escuro" href="#apoiar" data-pagina-link="apoiar">Quero me inscrever</a>
+        </div>
+      </article>
+    </div>
+  </div>
+
+  <div class="chamado">
+    <h2 class="revelar">Não sabe por<br>onde <em>começar</em>?</h2>
+    <p class="revelar">Texto de exemplo: fale com a gente e a gente te
+       ajuda a escolher a escola certa para o seu momento.</p>
+    <a class="botao botao-cheio revelar" href="#apoiar" data-pagina-link="apoiar">Falar com a base</a>
+  </div>
+</section>
+
+<!-- ============================================================
+     PÁGINA 4 · QUERO APOIAR
+     ============================================================ -->
+<section class="pagina" id="pagina-apoiar" data-pagina="apoiar">
+  <div class="hero hero-menor">
+    <div class="hero-fundo hero-fundo-apoiar" aria-hidden="true"></div>
+    <p class="selo-exemplo">Foto de fundo · exemplo</p>
+    <div class="hero-texto">
+      <p class="etiqueta">Quero apoiar</p>
+      <h1>Faça parte<br>da <em>missão</em></h1>
+    </div>
+  </div>
+
+  <!-- FORMAS DE APOIAR (cards) -->
+  <div class="secao">
+    <p class="texto-grande revelar">
+      Texto de exemplo: explique em uma frase por que o apoio importa
+      e como cada oferta é usada na base.
+    </p>
+    <div class="grade-cards">
+      <article class="card card-claro revelar">
+        <p class="card-numero">01</p>
+        <h3>Apoio mensal</h3>
+        <p>Texto de exemplo: torne-se um mantenedor mensal e ajude a
+           sustentar obreiros, escolas e projetos da base.</p>
+      </article>
+      <article class="card card-claro revelar">
+        <p class="card-numero">02</p>
+        <h3>Oferta única</h3>
+        <p>Texto de exemplo: faça uma oferta de qualquer valor, uma
+           única vez, pelo Pix ou transferência.</p>
+        <!-- Troque pela chave Pix real da base -->
+        <p class="pix-exemplo">Pix (exemplo): apoio@suabase.org</p>
+      </article>
+      <article class="card card-claro revelar">
+        <p class="card-numero">03</p>
+        <h3>Oração e voluntariado</h3>
+        <p>Texto de exemplo: apoie orando pela base e pelos alunos, ou
+           venha servir como voluntário por uma temporada.</p>
+      </article>
+    </div>
+  </div>
+
+  <!-- FORMULÁRIO DE CONTATO (exemplo: ainda não envia de verdade;
+       o script.js só mostra a confirmação na tela. Para receber as
+       mensagens, ligue o formulário a um serviço como Formspree ou
+       troque o botão por um link de WhatsApp/e-mail.) -->
+  <div class="secao secao-escura">
+    <p class="etiqueta revelar">Fale com a gente</p>
+    <h2 class="titulo-secao revelar">Quero apoiar</h2>
+    <form class="formulario revelar" id="formulario-apoio">
+      <label>
+        Seu nome
+        <input type="text" name="nome" placeholder="Ex.: Maria Silva" required>
+      </label>
+      <label>
+        Seu e-mail
+        <input type="email" name="email" placeholder="voce@email.com" required>
+      </label>
+      <label>
+        Como você quer apoiar?
+        <select name="tipo">
+          <option>Apoio mensal</option>
+          <option>Oferta única</option>
+          <option>Oração</option>
+          <option>Voluntariado</option>
+          <option>Quero me inscrever numa escola</option>
+        </select>
+      </label>
+      <label>
+        Mensagem
+        <textarea name="mensagem" rows="4"
+                  placeholder="Escreva aqui a sua mensagem..."></textarea>
+      </label>
+      <button class="botao botao-cheio" type="submit">Enviar</button>
+      <p class="formulario-aviso" id="formulario-aviso" hidden>
+        Obrigado! (Exemplo: o formulário ainda não envia de verdade —
+        ligue a um serviço de formulários para receber as mensagens.)
+      </p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================================================
+     RODAPÉ em colunas, espelhando o menu.
+     Troque os links "#" pelas redes sociais reais da base.
+     ============================================================ -->
+<footer class="rodape">
+  <div class="rodape-grade">
+    <div class="rodape-coluna rodape-marca">
+      <a class="logo" href="#inicio" data-pagina-link="inicio">BASE<span>.</span></a>
+      <p>Texto de exemplo: uma frase curta sobre a base e a cidade
+         onde vocês estão.</p>
+    </div>
+    <nav class="rodape-coluna" aria-label="Menu do rodapé">
+      <h4>Menu</h4>
+      <a href="#inicio" data-pagina-link="inicio">Página inicial</a>
+      <a href="#jocum" data-pagina-link="jocum">O que é a JOCUM</a>
+      <a href="#escolas" data-pagina-link="escolas">Escolas</a>
+      <a href="#apoiar" data-pagina-link="apoiar">Quero apoiar</a>
+    </nav>
+    <div class="rodape-coluna">
+      <h4>Contato</h4>
+      <!-- Troque pelos contatos reais -->
+      <a href="mailto:contato@suabase.org">contato@suabase.org</a>
+      <p>Endereço de exemplo<br>Cidade — UF</p>
+    </div>
+    <div class="rodape-coluna">
+      <h4>Redes sociais</h4>
+      <!-- Troque "#" pelos links reais das redes da base -->
+      <a href="#" target="_blank" rel="noopener">Instagram</a>
+      <a href="#" target="_blank" rel="noopener">YouTube</a>
+      <a href="#" target="_blank" rel="noopener">Facebook</a>
+    </div>
+  </div>
+  <p class="rodape-fim">© <span id="ano-atual">2026</span> Base · JOCUM — texto de exemplo, troque pelo nome real.</p>
+</footer>
+
+<!-- Ligação com o JavaScript: esta linha conecta o index.html ao script.js -->
+<script src="script.js"></script>
+</body>
+</html>

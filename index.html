@@ -121,7 +121,7 @@
         <span class="selo-exemplo selo-canto">Exemplo</span>
         <div class="destaque-texto">
           <h3>Escola de discipulado</h3>
-          <a class="botao-destaque" href="#escolas" data-pagina-link="escolas">Saiba mais</a>
+          <a class="botao-destaque" href="#escola-eted" data-pagina-link="escola-eted">Saiba mais</a>
         </div>
       </article>
 
@@ -284,9 +284,15 @@
 
 <!-- ============================================================
      PÁGINA 3 · ESCOLAS
-     Para adicionar uma escola, copie um bloco
-     <article class="card-escola">...</article> inteiro e cole
-     depois do último, trocando nome, duração e texto.
+     Cada card tem o botão "Saiba mais", que abre a página de
+     explicação daquela escola (páginas 3A, 3B e 3C, logo
+     abaixo), e o botão do formulário de inscrição.
+     Para adicionar uma escola nova: copie um bloco
+     <article class="card-escola">...</article> inteiro, cole
+     depois do último e troque nome, duração e texto; depois
+     copie também uma página de escola inteira (ex.: a 3A),
+     troque o data-pagina dela (ex.: "escola-nova") e aponte
+     o "Saiba mais" do card novo para esse mesmo nome.
      ============================================================ -->
 <section class="pagina" id="pagina-escolas" data-pagina="escolas">
   <div class="hero hero-menor">
@@ -319,7 +325,10 @@
             <li><strong>Duração:</strong> exemplo — 5 meses</li>
             <li><strong>Próxima turma:</strong> exemplo — março</li>
           </ul>
-          <a class="botao botao-escuro" href="#apoiar" data-pagina-link="apoiar">Quero me inscrever</a>
+          <div class="escola-botoes">
+            <a class="botao botao-escuro" href="#escola-eted" data-pagina-link="escola-eted">Saiba mais</a>
+            <a class="botao botao-cheio" href="#formulario" data-pagina-link="formulario" data-escola="ETED — Escola de Treinamento e Discipulado">Formulário de inscrição</a>
+          </div>
         </div>
       </article>
 
@@ -336,7 +345,10 @@
             <li><strong>Duração:</strong> exemplo — 3 meses</li>
             <li><strong>Pré-requisito:</strong> exemplo — ETED concluída</li>
           </ul>
-          <a class="botao botao-escuro" href="#apoiar" data-pagina-link="apoiar">Quero me inscrever</a>
+          <div class="escola-botoes">
+            <a class="botao botao-escuro" href="#escola-missoes" data-pagina-link="escola-missoes">Saiba mais</a>
+            <a class="botao botao-cheio" href="#formulario" data-pagina-link="formulario" data-escola="Escola de Missões">Formulário de inscrição</a>
+          </div>
         </div>
       </article>
 
@@ -353,7 +365,10 @@
             <li><strong>Duração:</strong> exemplo — 3 meses</li>
             <li><strong>Próxima turma:</strong> exemplo — agosto</li>
           </ul>
-          <a class="botao botao-escuro" href="#apoiar" data-pagina-link="apoiar">Quero me inscrever</a>
+          <div class="escola-botoes">
+            <a class="botao botao-escuro" href="#escola-artes" data-pagina-link="escola-artes">Saiba mais</a>
+            <a class="botao botao-cheio" href="#formulario" data-pagina-link="formulario" data-escola="Escola de Artes">Formulário de inscrição</a>
+          </div>
         </div>
       </article>
     </div>
@@ -364,6 +379,454 @@
     <p class="revelar">Texto de exemplo: fale com a gente e a gente te
        ajuda a escolher a escola certa para o seu momento.</p>
     <a class="botao botao-cheio revelar" href="#apoiar" data-pagina-link="apoiar">Falar com a base</a>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     PÁGINA 3A · ETED — ESCOLA DE TREINAMENTO E DISCIPULADO (página de explicação)
+     Chega aqui pelo botão "Saiba mais" do card da escola.
+     Troque todos os textos de exemplo pelos reais da escola.
+     ============================================================ -->
+<section class="pagina pagina-escola" id="pagina-escola-eted" data-pagina="escola-eted">
+  <div class="hero hero-menor">
+    <div class="hero-fundo hero-fundo-eted" aria-hidden="true"></div>
+    <p class="selo-exemplo">Foto de fundo · exemplo</p>
+    <div class="hero-texto">
+      <p class="etiqueta">ETED — Escola de Treinamento e Discipulado</p>
+      <h1 class="hero-titulo-menor">Conhecer a Deus.<br>Fazê-lo <em>conhecido</em>.</h1>
+      <p class="hero-apoio">Texto de exemplo: a escola porta de entrada da JOCUM — um tempo de discipulado, transformação e prático missionário.</p>
+      <div class="hero-botoes">
+        <a class="botao botao-cheio botao-grande" href="#formulario" data-pagina-link="formulario" data-escola="ETED — Escola de Treinamento e Discipulado">Ir para o formulário de inscrição</a>
+        <a class="botao botao-contorno" href="#escolas" data-pagina-link="escolas">← Voltar para Escolas</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- O QUE É -->
+  <div class="secao">
+    <p class="etiqueta revelar">O que é</p>
+    <h2 class="titulo-secao revelar">O que é esta escola</h2>
+    <p class="texto-grande revelar">Texto de exemplo: a ETED (Escola de Treinamento e Discipulado) é a escola inicial da JOCUM. Nela, o aluno separa um tempo para conhecer a Deus mais fundo, entender a sua identidade e o seu chamado, e depois sai para colocar tudo isso em prática servindo pessoas.</p>
+    <p class="texto revelar">Texto de exemplo: conte aqui como a ETED acontece na sua base — o clima da escola, a vida em comunidade, os cultos, os pequenos grupos e o acompanhamento de perto que cada aluno recebe da equipe.</p>
+  </div>
+
+  <!-- COMO FUNCIONA (fases) -->
+  <div class="secao secao-clara">
+    <p class="etiqueta revelar">Como funciona</p>
+    <h2 class="titulo-secao revelar">As fases da escola</h2>
+    <p class="texto revelar">
+      Texto de exemplo: explique aqui, em uma frase, como a escola
+      é dividida do começo ao fim.
+    </p>
+    <div class="grade-cards">
+        <article class="card card-claro revelar">
+          <p class="card-numero">Fase 1</p>
+          <h3>Teórica</h3>
+          <p>Texto de exemplo: semanas de aulas na base, com temas como caráter de Deus, ouvir a voz de Deus, identidade, arrependimento e missões. Troque pelo tempo real desta fase.</p>
+        </article>
+        <article class="card card-claro revelar">
+          <p class="card-numero">Fase 2</p>
+          <h3>Prático</h3>
+          <p>Texto de exemplo: a turma sai em viagem missionária para servir em outra cidade ou país, aplicando o que aprendeu. Troque pelo destino e tempo reais.</p>
+        </article>
+        <article class="card card-claro revelar">
+          <p class="card-numero">Depois</p>
+          <h3>E depois da ETED?</h3>
+          <p>Texto de exemplo: muitos alunos voltam para a base como obreiros, fazem outra escola de segundo nível ou voltam para a sua igreja e cidade transformados.</p>
+        </article>
+    </div>
+  </div>
+
+  <!-- PARA QUEM É + O QUE VAI VIVER/APRENDER -->
+  <div class="secao">
+    <div class="grade-duas">
+      <div class="bloco-info revelar">
+        <p class="etiqueta">Para quem é</p>
+        <h2 class="titulo-bloco">É para você se...</h2>
+        <ul class="lista-check">
+          <li>Texto de exemplo: você quer conhecer a Deus mais fundo e crescer no discipulado.</li>
+          <li>Texto de exemplo: você sente um chamado para missões e quer dar o primeiro passo.</li>
+          <li>Texto de exemplo: você quer um tempo separado para Deus antes de decidir os próximos passos da vida.</li>
+        </ul>
+      </div>
+      <div class="bloco-info revelar">
+        <p class="etiqueta">O que você vai viver</p>
+        <h2 class="titulo-bloco">Você vai aprender</h2>
+        <ul class="lista-check">
+          <li>Texto de exemplo: ouvir a voz de Deus e andar em obediência.</li>
+          <li>Texto de exemplo: identidade, cura e transformação de caráter.</li>
+          <li>Texto de exemplo: evangelismo, intercessão e trabalho em equipe.</li>
+          <li>Texto de exemplo: vida em comunidade e serviço no dia a dia.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- INFORMAÇÕES PRÁTICAS -->
+  <div class="secao secao-escura">
+    <p class="etiqueta revelar">Informações práticas</p>
+    <h2 class="titulo-secao revelar">Antes de se inscrever</h2>
+    <div class="grade-infos">
+        <div class="info-item revelar">
+          <h3>Duração</h3>
+          <p>Exemplo: 5 meses (teórica + prático). Troque pelo tempo real.</p>
+        </div>
+        <div class="info-item revelar">
+          <h3>Próxima turma</h3>
+          <p>Exemplo: março. Troque pela data real de início.</p>
+        </div>
+        <div class="info-item revelar">
+          <h3>Pré-requisito</h3>
+          <p>Exemplo: nenhum — é a escola de entrada. Troque se houver idade mínima ou outro requisito.</p>
+        </div>
+        <div class="info-item revelar">
+          <h3>Local</h3>
+          <p>Exemplo: na base, com moradia e alimentação inclusas. Troque pelo endereço/condições reais.</p>
+        </div>
+        <div class="info-item revelar">
+          <h3>Investimento</h3>
+          <p>Exemplo: valor da escola + prático. Troque pelos valores reais e formas de pagamento.</p>
+        </div>
+        <div class="info-item revelar">
+          <h3>Inscrição</h3>
+          <p>Preencha o formulário de inscrição e a equipe entra em contato com os próximos passos.</p>
+        </div>
+    </div>
+  </div>
+
+  <!-- CHAMADO PARA O FORMULÁRIO -->
+  <div class="chamado">
+    <h2 class="revelar">Pronto para<br>dar o <em>primeiro passo</em>?</h2>
+    <p class="revelar">Texto de exemplo: convide a pessoa a preencher o
+       formulário de inscrição — leva poucos minutos e a equipe da
+       base entra em contato depois.</p>
+    <a class="botao botao-cheio botao-grande revelar" href="#formulario" data-pagina-link="formulario" data-escola="ETED — Escola de Treinamento e Discipulado">Preencher o formulário de inscrição</a>
+  </div>
+</section>
+
+<!-- ============================================================
+     PÁGINA 3B · ESCOLA DE MISSÕES (página de explicação)
+     Chega aqui pelo botão "Saiba mais" do card da escola.
+     Troque todos os textos de exemplo pelos reais da escola.
+     ============================================================ -->
+<section class="pagina pagina-escola" id="pagina-escola-missoes" data-pagina="escola-missoes">
+  <div class="hero hero-menor">
+    <div class="hero-fundo hero-fundo-missoes" aria-hidden="true"></div>
+    <p class="selo-exemplo">Foto de fundo · exemplo</p>
+    <div class="hero-texto">
+      <p class="etiqueta">Escola de Missões</p>
+      <h1 class="hero-titulo-menor">Preparado para<br>o <em>campo</em></h1>
+      <p class="hero-apoio">Texto de exemplo: treinamento para quem já fez a ETED e quer se preparar para missões de longo prazo.</p>
+      <div class="hero-botoes">
+        <a class="botao botao-cheio botao-grande" href="#formulario" data-pagina-link="formulario" data-escola="Escola de Missões">Ir para o formulário de inscrição</a>
+        <a class="botao botao-contorno" href="#escolas" data-pagina-link="escolas">← Voltar para Escolas</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- O QUE É -->
+  <div class="secao">
+    <p class="etiqueta revelar">O que é</p>
+    <h2 class="titulo-secao revelar">O que é esta escola</h2>
+    <p class="texto-grande revelar">Texto de exemplo: a Escola de Missões é uma escola de segundo nível, para quem já concluiu a ETED e sente o chamado de servir por mais tempo no campo missionário — em outra cidade, outro estado ou outro país.</p>
+    <p class="texto revelar">Texto de exemplo: explique aqui o foco da escola na sua base: quais povos ou lugares vocês alcançam, que tipo de trabalho os alunos aprendem a fazer e como a escola se conecta com os projetos da base.</p>
+  </div>
+
+  <!-- COMO FUNCIONA (fases) -->
+  <div class="secao secao-clara">
+    <p class="etiqueta revelar">Como funciona</p>
+    <h2 class="titulo-secao revelar">As fases da escola</h2>
+    <p class="texto revelar">
+      Texto de exemplo: explique aqui, em uma frase, como a escola
+      é dividida do começo ao fim.
+    </p>
+    <div class="grade-cards">
+        <article class="card card-claro revelar">
+          <p class="card-numero">Fase 1</p>
+          <h3>Teórica</h3>
+          <p>Texto de exemplo: aulas sobre missiologia, cultura, plantação de igrejas, desenvolvimento comunitário e estratégia missionária. Troque pelos temas reais.</p>
+        </article>
+        <article class="card card-claro revelar">
+          <p class="card-numero">Fase 2</p>
+          <h3>Prático de campo</h3>
+          <p>Texto de exemplo: tempo servindo junto a uma equipe ou projeto missionário, aprendendo na prática. Troque pelo lugar e tempo reais.</p>
+        </article>
+        <article class="card card-claro revelar">
+          <p class="card-numero">Depois</p>
+          <h3>E depois da escola?</h3>
+          <p>Texto de exemplo: o aluno pode sair como missionário de longo prazo, voltar para servir na base ou ajudar a abrir um novo trabalho.</p>
+        </article>
+    </div>
+  </div>
+
+  <!-- PARA QUEM É + O QUE VAI VIVER/APRENDER -->
+  <div class="secao">
+    <div class="grade-duas">
+      <div class="bloco-info revelar">
+        <p class="etiqueta">Para quem é</p>
+        <h2 class="titulo-bloco">É para você se...</h2>
+        <ul class="lista-check">
+          <li>Texto de exemplo: você já concluiu a ETED e quer continuar se preparando.</li>
+          <li>Texto de exemplo: você tem um povo, cidade ou país no coração.</li>
+          <li>Texto de exemplo: você quer servir por um tempo mais longo, e não só numa viagem curta.</li>
+        </ul>
+      </div>
+      <div class="bloco-info revelar">
+        <p class="etiqueta">O que você vai viver</p>
+        <h2 class="titulo-bloco">Você vai aprender</h2>
+        <ul class="lista-check">
+          <li>Texto de exemplo: como entender e respeitar outra cultura.</li>
+          <li>Texto de exemplo: estratégias para alcançar povos não alcançados.</li>
+          <li>Texto de exemplo: trabalho em equipe e liderança no campo.</li>
+          <li>Texto de exemplo: sustentabilidade e cuidado com a família missionária.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- INFORMAÇÕES PRÁTICAS -->
+  <div class="secao secao-escura">
+    <p class="etiqueta revelar">Informações práticas</p>
+    <h2 class="titulo-secao revelar">Antes de se inscrever</h2>
+    <div class="grade-infos">
+        <div class="info-item revelar">
+          <h3>Duração</h3>
+          <p>Exemplo: 3 meses (teórica + prático). Troque pelo tempo real.</p>
+        </div>
+        <div class="info-item revelar">
+          <h3>Próxima turma</h3>
+          <p>Exemplo: agosto. Troque pela data real de início.</p>
+        </div>
+        <div class="info-item revelar">
+          <h3>Pré-requisito</h3>
+          <p>Exemplo: ETED concluída. Troque se houver outros requisitos.</p>
+        </div>
+        <div class="info-item revelar">
+          <h3>Local</h3>
+          <p>Exemplo: na base, com prático fora. Troque pelos lugares reais.</p>
+        </div>
+        <div class="info-item revelar">
+          <h3>Investimento</h3>
+          <p>Exemplo: valor da escola + prático. Troque pelos valores reais e formas de pagamento.</p>
+        </div>
+        <div class="info-item revelar">
+          <h3>Inscrição</h3>
+          <p>Preencha o formulário de inscrição e a equipe entra em contato com os próximos passos.</p>
+        </div>
+    </div>
+  </div>
+
+  <!-- CHAMADO PARA O FORMULÁRIO -->
+  <div class="chamado">
+    <h2 class="revelar">O campo está<br><em>chamando</em>?</h2>
+    <p class="revelar">Texto de exemplo: convide a pessoa a preencher o
+       formulário de inscrição — leva poucos minutos e a equipe da
+       base entra em contato depois.</p>
+    <a class="botao botao-cheio botao-grande revelar" href="#formulario" data-pagina-link="formulario" data-escola="Escola de Missões">Preencher o formulário de inscrição</a>
+  </div>
+</section>
+
+<!-- ============================================================
+     PÁGINA 3C · ESCOLA DE ARTES (página de explicação)
+     Chega aqui pelo botão "Saiba mais" do card da escola.
+     Troque todos os textos de exemplo pelos reais da escola.
+     ============================================================ -->
+<section class="pagina pagina-escola" id="pagina-escola-artes" data-pagina="escola-artes">
+  <div class="hero hero-menor">
+    <div class="hero-fundo hero-fundo-artes" aria-hidden="true"></div>
+    <p class="selo-exemplo">Foto de fundo · exemplo</p>
+    <div class="hero-texto">
+      <p class="etiqueta">Escola de Artes</p>
+      <h1 class="hero-titulo-menor">Arte que<br><em>alcança</em> pessoas</h1>
+      <p class="hero-apoio">Texto de exemplo: use desenho, animação, música e teatro como linguagem para alcançar pessoas e culturas.</p>
+      <div class="hero-botoes">
+        <a class="botao botao-cheio botao-grande" href="#formulario" data-pagina-link="formulario" data-escola="Escola de Artes">Ir para o formulário de inscrição</a>
+        <a class="botao botao-contorno" href="#escolas" data-pagina-link="escolas">← Voltar para Escolas</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- O QUE É -->
+  <div class="secao">
+    <p class="etiqueta revelar">O que é</p>
+    <h2 class="titulo-secao revelar">O que é esta escola</h2>
+    <p class="texto-grande revelar">Texto de exemplo: a Escola de Artes treina artistas cristãos a usar o seu dom com excelência e propósito — criando obras que comunicam o evangelho de um jeito que palavras sozinhas nem sempre alcançam.</p>
+    <p class="texto revelar">Texto de exemplo: conte aqui quais artes a escola trabalha na sua base (desenho, animação, música, teatro, dança...), quem são os professores e que tipo de projeto os alunos produzem durante a escola.</p>
+  </div>
+
+  <!-- COMO FUNCIONA (fases) -->
+  <div class="secao secao-clara">
+    <p class="etiqueta revelar">Como funciona</p>
+    <h2 class="titulo-secao revelar">As fases da escola</h2>
+    <p class="texto revelar">
+      Texto de exemplo: explique aqui, em uma frase, como a escola
+      é dividida do começo ao fim.
+    </p>
+    <div class="grade-cards">
+        <article class="card card-claro revelar">
+          <p class="card-numero">Fase 1</p>
+          <h3>Teórica e prática</h3>
+          <p>Texto de exemplo: aulas sobre a visão de Deus para as artes, técnica e muita prática em ateliê/estúdio. Troque pelos temas e tempo reais.</p>
+        </article>
+        <article class="card card-claro revelar">
+          <p class="card-numero">Fase 2</p>
+          <h3>Projeto e prático</h3>
+          <p>Texto de exemplo: a turma cria um projeto artístico completo e apresenta/servi com ele numa comunidade. Troque pelo formato real.</p>
+        </article>
+        <article class="card card-claro revelar">
+          <p class="card-numero">Depois</p>
+          <h3>E depois da escola?</h3>
+          <p>Texto de exemplo: o aluno pode servir com arte na base, na sua igreja ou em projetos missionários, ou seguir para outra escola.</p>
+        </article>
+    </div>
+  </div>
+
+  <!-- PARA QUEM É + O QUE VAI VIVER/APRENDER -->
+  <div class="secao">
+    <div class="grade-duas">
+      <div class="bloco-info revelar">
+        <p class="etiqueta">Para quem é</p>
+        <h2 class="titulo-bloco">É para você se...</h2>
+        <ul class="lista-check">
+          <li>Texto de exemplo: você desenha, anima, toca, canta ou atua e quer usar isso para Deus.</li>
+          <li>Texto de exemplo: você quer crescer tecnicamente sem perder o coração missionário.</li>
+          <li>Texto de exemplo: você sonha em alcançar pessoas através da arte.</li>
+        </ul>
+      </div>
+      <div class="bloco-info revelar">
+        <p class="etiqueta">O que você vai viver</p>
+        <h2 class="titulo-bloco">Você vai aprender</h2>
+        <ul class="lista-check">
+          <li>Texto de exemplo: a visão bíblica da arte e do artista.</li>
+          <li>Texto de exemplo: técnica e processo criativo na sua área.</li>
+          <li>Texto de exemplo: como contar histórias que tocam o coração.</li>
+          <li>Texto de exemplo: trabalho em equipe num projeto artístico real.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- INFORMAÇÕES PRÁTICAS -->
+  <div class="secao secao-escura">
+    <p class="etiqueta revelar">Informações práticas</p>
+    <h2 class="titulo-secao revelar">Antes de se inscrever</h2>
+    <div class="grade-infos">
+        <div class="info-item revelar">
+          <h3>Duração</h3>
+          <p>Exemplo: 3 meses. Troque pelo tempo real.</p>
+        </div>
+        <div class="info-item revelar">
+          <h3>Próxima turma</h3>
+          <p>Exemplo: agosto. Troque pela data real de início.</p>
+        </div>
+        <div class="info-item revelar">
+          <h3>Pré-requisito</h3>
+          <p>Exemplo: ETED concluída (ou não — troque pelo requisito real da sua base).</p>
+        </div>
+        <div class="info-item revelar">
+          <h3>Local</h3>
+          <p>Exemplo: na base, com ateliê/estúdio. Troque pelas condições reais.</p>
+        </div>
+        <div class="info-item revelar">
+          <h3>Investimento</h3>
+          <p>Exemplo: valor da escola + materiais. Troque pelos valores reais e formas de pagamento.</p>
+        </div>
+        <div class="info-item revelar">
+          <h3>Inscrição</h3>
+          <p>Preencha o formulário de inscrição e a equipe entra em contato com os próximos passos.</p>
+        </div>
+    </div>
+  </div>
+
+  <!-- CHAMADO PARA O FORMULÁRIO -->
+  <div class="chamado">
+    <h2 class="revelar">Sua arte tem<br>um <em>propósito</em></h2>
+    <p class="revelar">Texto de exemplo: convide a pessoa a preencher o
+       formulário de inscrição — leva poucos minutos e a equipe da
+       base entra em contato depois.</p>
+    <a class="botao botao-cheio botao-grande revelar" href="#formulario" data-pagina-link="formulario" data-escola="Escola de Artes">Preencher o formulário de inscrição</a>
+  </div>
+</section>
+
+<!-- ============================================================
+     PÁGINA 3D · FORMULÁRIO DE INSCRIÇÃO
+     É para cá que levam os botões "Formulário de inscrição"
+     das páginas de cada escola. O botão já deixa a escola
+     escolhida no campo "Qual escola?" (quem faz isso é o
+     script.js, na parte 7).
+
+     ATENÇÃO — EXEMPLO: este formulário ainda NÃO envia de
+     verdade; ele só mostra a confirmação na tela. Para
+     receber as inscrições de verdade, escolha um caminho:
+     1) Formspree (formspree.io): crie um formulário lá e
+        troque a linha <form ...> por
+        <form class="formulario revelar"
+              action="https://formspree.io/f/SEU-CODIGO" method="POST">
+        (e apague a parte 7 do script.js, que segura o envio);
+     2) Google Forms: crie o formulário no Google e troque
+        os botões "Formulário de inscrição" por um link para
+        ele, assim:
+        <a class="botao botao-cheio botao-grande"
+           href="LINK-DO-SEU-GOOGLE-FORMS" target="_blank"
+           rel="noopener">Preencher o formulário de inscrição</a>
+     ============================================================ -->
+<section class="pagina" id="pagina-formulario" data-pagina="formulario">
+  <div class="hero hero-menor">
+    <div class="hero-fundo hero-fundo-formulario" aria-hidden="true"></div>
+    <p class="selo-exemplo">Foto de fundo · exemplo</p>
+    <div class="hero-texto">
+      <p class="etiqueta">Inscrição</p>
+      <h1 class="hero-titulo-menor">Formulário de<br><em>inscrição</em></h1>
+      <p class="hero-apoio">
+        Texto de exemplo: preencha os dados abaixo para se inscrever
+        numa escola. A equipe da base entra em contato com os
+        próximos passos.
+      </p>
+      <div class="hero-botoes">
+        <a class="botao botao-contorno" href="#escolas" data-pagina-link="escolas">← Voltar para Escolas</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="secao secao-escura">
+    <p class="etiqueta revelar">Inscreva-se</p>
+    <h2 class="titulo-secao revelar">Quero me inscrever</h2>
+    <form class="formulario revelar" id="formulario-inscricao">
+      <label>
+        Seu nome completo
+        <input type="text" name="nome" placeholder="Ex.: Maria Silva" required>
+      </label>
+      <label>
+        Seu e-mail
+        <input type="email" name="email" placeholder="voce@email.com" required>
+      </label>
+      <label>
+        Seu WhatsApp (com DDD)
+        <input type="tel" name="whatsapp" placeholder="Ex.: (47) 99999-9999" required>
+      </label>
+      <label>
+        Qual escola?
+        <select name="escola" id="escola-escolhida" required>
+          <option value="">Escolha a escola...</option>
+          <option>ETED — Escola de Treinamento e Discipulado</option>
+          <option>Escola de Missões</option>
+          <option>Escola de Artes</option>
+          <option>Ainda não sei — quero ajuda para escolher</option>
+        </select>
+      </label>
+      <label>
+        Conte um pouco sobre você
+        <textarea name="mensagem" rows="4"
+                  placeholder="De onde você é, sua igreja, por que quer fazer a escola..."></textarea>
+      </label>
+      <button class="botao botao-cheio botao-grande" type="submit">Enviar inscrição</button>
+      <p class="formulario-aviso" id="formulario-inscricao-aviso" hidden>
+        Obrigado! (Exemplo: o formulário ainda não envia de verdade —
+        ligue a um serviço de formulários para receber as inscrições,
+        como explicado no comentário no topo desta página no código.)
+      </p>
+    </form>
   </div>
 </section>
 
@@ -468,6 +931,10 @@
       <a href="#inicio" data-pagina-link="inicio">Página inicial</a>
       <a href="#jocum" data-pagina-link="jocum">O que é a JOCUM</a>
       <a href="#escolas" data-pagina-link="escolas">Escolas</a>
+      <a href="#escola-eted" data-pagina-link="escola-eted">ETED</a>
+      <a href="#escola-missoes" data-pagina-link="escola-missoes">Escola de Missões</a>
+      <a href="#escola-artes" data-pagina-link="escola-artes">Escola de Artes</a>
+      <a href="#formulario" data-pagina-link="formulario">Formulário de inscrição</a>
       <a href="#apoiar" data-pagina-link="apoiar">Quero apoiar</a>
     </nav>
     <div class="rodape-coluna">

@@ -4,8 +4,10 @@
 // 2) Menu transparente sobre o hero, sólido ao rolar
 // 3) Menu do celular (botão ☰)
 // 4) Animação dos elementos ao rolar a página
-// 5) Formulário de apoio (exemplo) e ano atual no rodapé
+// 5) Formulário de apoio (exemplo)
 // 6) Barra de rolagem embaixo dos cards de destaques
+// 7) Formulário de inscrição das escolas (exemplo) e ano
+//    atual no rodapé
 // ============================================================
 
 // ---------- 1) Troca de páginas ----------
@@ -28,10 +30,16 @@ function mostrarPagina(nome) {
     mostrarPagina("inicio");
     return;
   }
-  // Marca no menu qual página está aberta
-  linksPagina.forEach((link) => {
-    link.classList.toggle("ativo", link.dataset.paginaLink === nome);
-  });
+  // Marca no menu qual página está aberta. Nas páginas de
+  // explicação de cada escola e no formulário de inscrição,
+  // quem fica destacado no menu é o item "Escolas".
+  const paginaDoMenu =
+    nome.startsWith("escola-") || nome === "formulario" ? "escolas" : nome;
+  document
+    .querySelectorAll("#menu-links [data-pagina-link]")
+    .forEach((link) => {
+      link.classList.toggle("ativo", link.dataset.paginaLink === paginaDoMenu);
+    });
   // Volta para o topo e fecha o menu do celular
   window.scrollTo({ top: 0 });
   fecharMenuCelular();
@@ -43,15 +51,21 @@ linksPagina.forEach((link) => {
   link.addEventListener("click", (evento) => {
     evento.preventDefault();
     const nome = link.dataset.paginaLink;
+    // Botão "Formulário de inscrição" de uma escola: já deixa
+    // aquela escola escolhida no campo "Qual escola?" do
+    // formulário (o nome vai no data-escola do botão).
+    if (link.dataset.escola) {
+      const campoEscola = document.querySelector("#escola-escolhida");
+      if (campoEscola) campoEscola.value = link.dataset.escola;
+    }
     history.replaceState(null, "", "#" + nome);
     mostrarPagina(nome);
   });
 });
 
-// Ao abrir o site, se o endereço tiver #escolas (por exemplo),
-// já abre direto naquela página
-const paginaDoEndereco = window.location.hash.replace("#", "");
-if (paginaDoEndereco) mostrarPagina(paginaDoEndereco);
+// (A abertura direto numa página pelo endereço, tipo
+// #escola-eted, fica no fim deste arquivo — parte 8 — porque
+// ela usa funções e elementos definidos mais abaixo.)
 
 // ---------- 2) Menu sólido ao rolar ----------
 // Sobre o hero o menu é transparente; depois de rolar um
@@ -157,6 +171,32 @@ if (fileiraDestaques && barraDestaques) {
   window.addEventListener("resize", sincronizarBarra);
   sincronizarBarra();
 }
+
+// ---------- 7) Formulário de inscrição (exemplo) ----------
+// Por enquanto o formulário NÃO envia nada: só mostra a
+// confirmação na tela. Para receber as inscrições de verdade,
+// ligue o <form> a um serviço como o Formspree ou troque os
+// botões por um link de Google Forms — o passo a passo está
+// no comentário da página do formulário, no index.html.
+const formularioInscricao = document.querySelector("#formulario-inscricao");
+const formularioInscricaoAviso = document.querySelector(
+  "#formulario-inscricao-aviso"
+);
+
+if (formularioInscricao && formularioInscricaoAviso) {
+  formularioInscricao.addEventListener("submit", (evento) => {
+    evento.preventDefault();
+    formularioInscricaoAviso.hidden = false;
+    formularioInscricao.reset();
+  });
+}
+
+// ---------- 8) Abrir direto numa página pelo endereço ----------
+// Se o endereço tiver #escolas, #escola-eted ou #formulario
+// (por exemplo), já abre direto naquela página — assim dá
+// para compartilhar o link de cada escola.
+const paginaDoEndereco = window.location.hash.replace("#", "");
+if (paginaDoEndereco) mostrarPagina(paginaDoEndereco);
 
 // Ano atual no rodapé, atualizado sozinho
 document.querySelector("#ano-atual").textContent = new Date().getFullYear();
